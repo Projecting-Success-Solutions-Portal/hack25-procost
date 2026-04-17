@@ -1,0 +1,127 @@
+{
+  "event": {
+    "name": "hack25",
+    "slug": "hack25",
+    "repo": "hack25",
+    "topics": [
+      "solution-centre",
+      "hack25",
+      "github",
+      "microsoft-azure",
+      "power-platform",
+      "python",
+      "hackathon",
+      "innovation",
+      "data",
+      "artificial-intelligence",
+      "collaboration",
+      "prototyping",
+      "challenge1",
+      "large-language-models",
+      "natural-language-processing",
+      "project-assurance",
+      "automation",
+      "evidence-management",
+      "assurance",
+      "llm"
+    ],
+    "technologies": [
+      "GitHub",
+      "Microsoft Azure",
+      "Power Platform",
+      "Python",
+      "Large Language Models",
+      "Natural Language Processing",
+      "HTML",
+      "JavaScript",
+      "D3.js",
+      "Microsoft Copilot",
+      "Microsoft Excel",
+      "Power Query",
+      "CSV",
+      "Data Analysis",
+      "Prompt Engineering",
+      "JSON",
+      "Power BI",
+      "ChatGPT",
+      "Word Documents",
+      "Ollama",
+      "DeepSeek-R1",
+      "LangChain",
+      "Streamlit",
+      "Tesseract OCR",
+      "Agentic AI",
+      "Email Automation",
+      "Data Visualisation",
+      "Data Analytics",
+      "Presentation",
+      "Video"
+    ]
+  },
+  "visibility": {
+    "event_repo": "public",
+    "team_repos": "public"
+  },
+  "repos": [
+    {
+      "type": "team",
+      "challenge_name": "Intelligent Cost Management: From Estimation to Execution",
+      "challenge_description": "This challenge examines how intelligent, data\u2011driven approaches can improve cost management across the full project lifecycle, from early estimates through to delivery and execution. Teams are invited to explore how advanced analytics and automation can enhance cost forecasting, track performance against estimates, identify emerging cost risks, and support timely intervention. The aim is to improve cost certainty, strengthen decision\u2011making, and enable organisations to better control expenditure while adapting to change during delivery.",
+      "challenge_slug": "challenge5",
+      "team_name": "ProCost",
+      "team_slug": "d",
+      "name": "hack25-procost",
+      "child_repo_path": "submissions/hack25-challenge5-d",
+      "url": "https://github.com/Projecting-Success-Solutions-Portal/hack25-procost.git",
+      "description": "ProCost built ProCost, a Power Apps and Power BI prototype for intelligent cost management that integrates actuals, forecasts and requisition data to provide scalable, modular cost visibility across the project lifecycle.",
+      "key_outcomes": "Expected to improve cost certainty and governance by centralising forecast input, increasing transparency of actual versus forecast spend, and enabling earlier identification of cost risk and variance.",
+      "important_files": [
+        {
+          "path": "README Team 5D - Planergy.txt",
+          "purpose": "Overview of the ProCost application, requirements, architecture and authorship."
+        },
+        {
+          "path": "Project Hack power app readme.txt",
+          "purpose": "Detailed technical description of the Power App screens, controls and data logic."
+        }
+      ],
+      "required_fields": {
+        "summary": "A Power Apps and Power BI solution for integrated cost forecasting and execution monitoring.",
+        "problem": "Cost data is fragmented across systems, making it difficult to maintain accurate forecasts and identify emerging cost risk.",
+        "approach": "Use Power Apps for controlled cost interaction and Power BI for integrated analysis and visualisation of actuals, forecasts and requisitions.",
+        "deliverables": "ProCost Power App, Power BI reporting model, supporting Excel datasets, and technical documentation."
+      },
+      "thumbnail_path": "",
+      "topics": [
+        "solution-centre",
+        "hack25",
+        "challenge5",
+        "power-apps",
+        "power-bi",
+        "excel",
+        "sap-data",
+        "power-query",
+        "cost-management",
+        "cost-forecasting",
+        "automation",
+        "project-controls",
+        "financial-performance",
+        "data-visualisation"
+      ],
+      "technologies": [
+        "Power Apps",
+        "Power BI",
+        "Excel",
+        "SAP Data",
+        "Power Query"
+      ],
+      "members": [
+        "Neil Headings",
+        "Stephanie Noyce",
+        "Holly Thomas",
+        "Aaron Kimber",
+        "Aliya Suleiman"
+      ]
+    }
+  ]
+}
